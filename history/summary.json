@@ -96,17 +96,17 @@
     "url": "https://pmountain.heavenfortress.com",
     "icon": "https://icons.duckduckgo.com/ip3/pmountain.heavenfortress.com.ico",
     "slug": "pmountain",
-    "status": "degraded",
-    "uptime": "96.54%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.00%",
-    "uptimeYear": "96.54%",
-    "time": 6646,
-    "timeDay": 5661,
-    "timeWeek": 2136,
-    "timeMonth": 3653,
-    "timeYear": 6646,
+    "status": "up",
+    "uptime": "96.53%",
+    "uptimeDay": "97.96%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "97.94%",
+    "uptimeYear": "96.53%",
+    "time": 6623,
+    "timeDay": 3197,
+    "timeWeek": 1980,
+    "timeMonth": 3567,
+    "timeYear": 6623,
     "dailyMinutesDown": {
       "2026-06-10": 427,
       "2026-06-15": 454,
@@ -141,7 +141,7 @@
       "2026-11-27": 289,
       "2026-11-26": 62,
       "2026-11-28": 522,
-      "2026-12-21": 1
+      "2026-12-21": 29
     }
   },
   {
@@ -190,17 +190,17 @@
     "url": "https://redcloud2810.heavenfortress.com/",
     "icon": "https://icons.duckduckgo.com/ip3/redcloud2810.heavenfortress.com.ico",
     "slug": "redcloud",
-    "status": "degraded",
-    "uptime": "97.65%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "97.65%",
-    "time": 4324,
-    "timeDay": 6753,
-    "timeWeek": 2722,
-    "timeMonth": 2485,
-    "timeYear": 4324,
+    "status": "up",
+    "uptime": "97.64%",
+    "uptimeDay": "98.00%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "97.64%",
+    "time": 4309,
+    "timeDay": 3792,
+    "timeWeek": 2512,
+    "timeMonth": 2434,
+    "timeYear": 4309,
     "dailyMinutesDown": {
       "2026-06-10": 193,
       "2026-06-15": 454,
@@ -223,7 +223,7 @@
       "2026-09-24": 233,
       "2026-10-29": 855,
       "2026-10-28": 734,
-      "2026-12-21": 0
+      "2026-12-21": 29
     }
   }
 ]
