@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/heavenfortress.com.ico",
     "slug": "member-system",
     "status": "up",
-    "uptime": "98.48%",
+    "uptime": "98.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.48%",
+    "uptimeYear": "98.49%",
     "time": 2805,
     "timeDay": 1540,
     "timeWeek": 1862,
-    "timeMonth": 1538,
+    "timeMonth": 1555,
     "timeYear": 2805,
     "dailyMinutesDown": {
       "2026-06-10": 433,
@@ -51,7 +51,7 @@
     "time": 161,
     "timeDay": 200,
     "timeWeek": 166,
-    "timeMonth": 156,
+    "timeMonth": 158,
     "timeYear": 161,
     "dailyMinutesDown": {}
   },
@@ -69,7 +69,7 @@
     "time": 156,
     "timeDay": 178,
     "timeWeek": 152,
-    "timeMonth": 174,
+    "timeMonth": 177,
     "timeYear": 156,
     "dailyMinutesDown": {}
   },
@@ -87,7 +87,7 @@
     "time": 169,
     "timeDay": 234,
     "timeWeek": 202,
-    "timeMonth": 184,
+    "timeMonth": 186,
     "timeYear": 169,
     "dailyMinutesDown": {}
   },
@@ -97,15 +97,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/pmountain.heavenfortress.com.ico",
     "slug": "pmountain",
     "status": "up",
-    "uptime": "96.14%",
-    "uptimeDay": "99.22%",
-    "uptimeWeek": "93.28%",
-    "uptimeMonth": "95.99%",
-    "uptimeYear": "96.14%",
+    "uptime": "96.15%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "93.39%",
+    "uptimeMonth": "96.01%",
+    "uptimeYear": "96.15%",
     "time": 6427,
     "timeDay": 4129,
     "timeWeek": 4027,
-    "timeMonth": 3181,
+    "timeMonth": 3188,
     "timeYear": 6427,
     "dailyMinutesDown": {
       "2026-06-10": 427,
@@ -145,8 +145,7 @@
       "2026-12-23": 457,
       "2026-12-26": 29,
       "2026-12-27": 626,
-      "2026-12-28": 11,
-      "2026-12-31": 11
+      "2026-12-28": 11
     }
   },
   {
@@ -163,7 +162,7 @@
     "time": 4059,
     "timeDay": 312,
     "timeWeek": 595,
-    "timeMonth": 562,
+    "timeMonth": 572,
     "timeYear": 4059,
     "dailyMinutesDown": {
       "2026-06-10": 195,
@@ -204,7 +203,7 @@
     "time": 4200,
     "timeDay": 1156,
     "timeWeek": 2366,
-    "timeMonth": 2520,
+    "timeMonth": 2534,
     "timeYear": 4200,
     "dailyMinutesDown": {
       "2026-06-10": 193,
